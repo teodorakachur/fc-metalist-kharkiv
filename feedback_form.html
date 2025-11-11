@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Feedback</title>
+    <link rel="stylesheet" href="mystyle.css">
+</head>
+
+
+<body>
+     <header>
+       <p> Сайт ФК Металіст Харків </p> 
+    </header>
+
+
+    <nav class="navbar">
+    <input type="checkbox" id="nav-toggle" class="nav-toggle">
+    <label for="nav-toggle" class="nav-toggle-label">Menu</label>
+
+    <div class="nav-links">
+        <a href="index.html">Головна</a>
+        <a href="team.html">Команда</a>
+        <a href="calendar.html">Календар</a>
+        <a href="club.html">Клуб</a>
+        <a href="login_form.html">Вхід</a>
+        <a href="registration_form.html">Зареєструватися</a>
+        <a href="feedback_form.html">Зворотній зв'язок</a>
+        <a href="rules.html">Правила</a>
+    </div>
+</nav><br><br>
+
+
+<main>
+        <form action="#" method="post" target="_self" class="feedbackform">
+
+          <fieldset>
+            <legend>Персональні дані</legend>
+                <label for="firstName"> Введіть ім'я </label>
+                <input type="text" name="firstName"> <br><br>
+
+                <label for="lastName"> Введіть прізвище </label>
+                <input type="text" name="lastName"> <br><br>
+
+                <label for="phone"> Введіть номер телефону </label>
+                <input type="tel" name="phone"> <br><br>
+
+                <label for="email"> Введіть адресу електронної пошти </label>
+                <input type="email" name="email"> <br><br>
+
+                <button type="reset"> Очистити форму</button> <br><br>
+          </fieldset>
+
+          <fieldset>
+            <legend>Повідомлення</legend><br>
+
+            <select>
+
+                <option>Скарга</option>
+                <option>Побажання</option>
+                <option>Коментар</option>
+
+            </select>
+
+                <textarea>
+                </textarea>
+
+                <input type="file">
+
+                <button type="submit">Надіслати</button>
+
+          </fieldset>
+
+        </form>
+
+    </main>
+    
+</body>
+
+
+</html>
